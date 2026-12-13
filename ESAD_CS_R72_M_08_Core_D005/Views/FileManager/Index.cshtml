@@ -1,0 +1,23 @@
+﻿
+
+
+<div class="row">
+    <div class="col">
+        <h1 class="display-6">File Manager</h1>
+        <h1 class="text-info">@TempData["msg"]</h1>
+    </div>
+</div>
+
+
+<div class="row">
+    <div class="col-6 mx-auto">
+        <form asp-action="UploadImage" asp-controller="FileManager" method="post" enctype="multipart/form-data" class="form-check form-control">
+            @* <label class="form-label">Image</label> *@
+            <div class="input-group border border-1 border-success rounded-3">
+                <input type="file" name="inputFile" class="form-control p-5 rounded-3" />
+            </div>
+            <button type="submit" class="btn btn-success mt-3">Submit</button>
+        </form>
+
+    </div>
+</div>
